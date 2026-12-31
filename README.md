@@ -10,6 +10,9 @@
   <a href="https://github.com/mohan-1018?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-GitHub-111827?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Repositories" />
   </a>
+  <a href="https://www.linkedin.com/in/mr-mohanram-chandrasekaran-3a282a41a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:mohanramchandrasekaran18@gmail.com">
     <img src="https://img.shields.io/badge/Email-Let's_Connect-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
