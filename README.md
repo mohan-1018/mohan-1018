@@ -29,16 +29,25 @@
 
 <table>
   <tr>
-    <td width="100%" colspan="2">
-      <h3>⚡ <a href="https://github.com/mohan-1018/AI-based-Motor-health-monitoring-and-early-fault-prediction">AI-Based Motor Health Monitoring &amp; Early Fault Prediction</a></h3>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/mohan-1018/AI-based-Motor-health-monitoring-and-early-fault-prediction">AI Motor Health Monitor</a></h3>
       <p>
-        End-to-end IoT predictive maintenance system using <b>ESP32, MPU6050 &amp; DHT22</b> to stream real-time vibration, temperature, humidity &amp; RPM over Wi-Fi. Features a <b>Random Forest Classifier</b>, live <b>2D Digital Twin dashboard</b>, remote L298N speed control, and autonomous hardware E-stop cutoff (<code>&gt;65°C</code> / <code>&gt;12 mm/s</code>).
+        End-to-end IoT predictive maintenance system using <b>ESP32, MPU6050 &amp; DHT22</b> with a <b>Random Forest Classifier</b>, live <b>2D Digital Twin dashboard</b>, remote L298N speed control &amp; autonomous E-stop cutoff (<code>&gt;65°C</code> / <code>&gt;12 mm/s</code>).
       </p>
       <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
       <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python_Flask-111827?style=flat-square&logo=flask&logoColor=white" />
       <img src="https://img.shields.io/badge/Random_Forest-10B981?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/mohan-1018/safeher-womens-safety-platform">SafeHer — Safety &amp; SOS Platform</a></h3>
+      <p>
+        Full-stack Women's Safety platform with <b>safe-route scoring, live GPS beacons, two-touch SOS, camouflage calculator &amp; fake call</b>. Built with React 19, Leaflet &amp; a complete <b>Java 17 Spring Boot</b> backend.
+      </p>
+      <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
     </td>
   </tr>
   <tr>
