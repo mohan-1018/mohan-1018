@@ -29,6 +29,19 @@
 
 <table>
   <tr>
+    <td width="100%" colspan="2">
+      <h3>🧠 <a href="https://github.com/mohan-1018/smart-ai-resume-analyzer-job-matcher">Smart AI Resume Analyzer &amp; Job Matcher</a></h3>
+      <p>
+        AI-powered <b>skill-based career planning</b> platform with <b>Apache PDFBox</b> ATS scoring, <b>Google Gemini AI</b> insights &amp; chat, weighted job matching, recruiter admin panel, ntfy notifications &amp; <b>JWT authentication</b>.
+      </p>
+      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/mohan-1018/AI-based-Motor-health-monitoring-and-early-fault-prediction">AI Motor Health Monitor</a></h3>
       <p>
