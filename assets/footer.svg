@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" fill="none">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="30%" stop-color="#1d4ed8" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#0891b2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="25%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="75%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <!-- Subtle PCB Trace / Oscilloscope Signal Footer -->
+  <path d="M0 36 H220 L240 20 L255 52 L270 12 L288 58 L306 36 H420 L435 28 L450 44 L465 36 H594 L612 18 L628 54 L645 14 L662 50 L678 36 H900" stroke="url(#strokeGrad)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/>
+  </path>
+  <rect x="0" y="0" width="900" height="72" fill="url(#waveGrad)" opacity="0.12"/>
+  <text x="450" y="64" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2">BUILT WITH PASSION FOR HARDWARE &amp; CODE  •  @MOHAN-1018</text>
+</svg>
